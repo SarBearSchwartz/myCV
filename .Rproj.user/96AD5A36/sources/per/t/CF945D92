@@ -3,7 +3,7 @@
     "path": "C:/Users/A00315273/GitHub/myCV/index.Rmd",
     "project_path": "index.Rmd",
     "type": "r_markdown",
-    "hash": "225892997",
+    "hash": "2354561613",
     "contents": "",
     "dirty": false,
     "created": 1745274877914.0,
@@ -13,14 +13,14 @@
         "source_window_id": "",
         "Source": "Source",
         "cursorPosition": "56,15",
-        "scrollLine": "25"
+        "scrollLine": "17"
     },
     "folds": "",
-    "lastKnownWriteTime": 1768587635,
+    "lastKnownWriteTime": 1774643831,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1768587635540,
+    "last_content_update": 1774643831,
     "read_only": false,
     "read_only_alternatives": []
 }

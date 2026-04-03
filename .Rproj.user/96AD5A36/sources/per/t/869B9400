@@ -3,7 +3,7 @@
     "path": "C:/Users/A00315273/GitHub/myCV/students.Rmd",
     "project_path": "students.Rmd",
     "type": "r_markdown",
-    "hash": "948026682",
+    "hash": "479205676",
     "contents": "",
     "dirty": false,
     "created": 1745279043077.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "68,0",
-        "scrollLine": "45"
+        "cursorPosition": "78,31",
+        "scrollLine": "68"
     },
     "folds": "",
-    "lastKnownWriteTime": 1745279066,
+    "lastKnownWriteTime": 1775246162,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1745279066951,
+    "last_content_update": 1775246162135,
     "read_only": false,
     "read_only_alternatives": []
 }

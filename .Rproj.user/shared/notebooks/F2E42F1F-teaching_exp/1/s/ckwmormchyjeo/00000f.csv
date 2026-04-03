@@ -1,0 +1,4 @@
+"0","readxl::read_excel(""data/teaching-experience.xlsx"") %>%"
+"0","  tidyr::fill(-why) %>%"
+"0","  dplyr::filter(level == ""undergrad"") %>% "
+"0","  vitae::detailed_entries(what, when, with, where, why)"

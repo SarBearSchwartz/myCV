@@ -1,0 +1,7 @@
+"0","readxl::read_excel(""data/students.xlsx"") %>%"
+"0","  tidyr::fill(-why) %>%"
+"0","  dplyr::filter(level == ""ms"","
+"0","                time == ""past"","
+"0","                me == ""member"") %>% "
+"0","  dplyr::arrange(desc(order)) %>% "
+"0","  vitae::detailed_entries(what, when, with, where, why)"
