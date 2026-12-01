@@ -27,16 +27,16 @@ readxl::read_excel("data/grant.xlsx",
                           .protect = FALSE)
 ```
 
-\clearpage
+<!-- \clearpage -->
 
-# Grants: Currently Drafting or Revising 
+<!-- # Grants: Currently Drafting or Revising  -->
 
 
 ```{r grant_revise}
-readxl::read_excel("data/grant.xlsx",
-                   sheet = "preping") %>%
-  tidyr::fill(-why) %>%
-  dplyr::arrange(desc(order)) %>% 
-  vitae::detailed_entries(what, when, with, where, why, 
-                          .protect = FALSE)
+# readxl::read_excel("data/grant.xlsx",
+#                    sheet = "preping") %>%
+#   tidyr::fill(-why) %>%
+#   dplyr::arrange(desc(order)) %>% 
+#   vitae::detailed_entries(what, when, with, where, why, 
+#                           .protect = FALSE)
 ```

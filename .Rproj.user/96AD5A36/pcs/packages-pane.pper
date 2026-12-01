@@ -1,7 +1,7 @@
 {
     "installOptions": {
         "installFromRepository": true,
-        "libraryPath": "C:/Users/A00315273/AppData/Local/Programs/R/R-4.5.2/library",
+        "libraryPath": "C:/Users/A00315273/AppData/Local/Programs/R/R-4.5.1/library",
         "installDependencies": true
     }
 }
